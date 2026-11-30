@@ -5,7 +5,7 @@ permalink: /talks/
 author_profile: true
 ---
 
-<p class="page__meta"><time datetime="2026-11-25T11:15:00+08:00">25 November 2026 · 11:15</time>–<time datetime="2026-11-25T11:45:00+08:00">11:45 SGT</time></p>
+<p class="page__meta"><time datetime="2026-11-25" lang="zh">2026 年 11 月 25 日</time></p>
 
 ## Zero Flow Methods ([NTU AIVP Workshop](https://sites.google.com/view/aivp-foundation-models/workshop?authuser=0))
 
