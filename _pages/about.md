@@ -36,6 +36,8 @@ Theory, Principle and Efficacy Workshop Outstanding Long Paper Award*
 My research interests lie in statistical machine learning, with a focus on deep generative models and their applications to computer vision. I am particularly interested in developing principled methods for solving high-dimensional machine learning problems through statistical discrepancies minimisation.
 
 ### Reviewer
+- UAI 2027
+- NeurIPS 2026 STODY Workshop
 - UAI 2026
 
 ### Research Interests
