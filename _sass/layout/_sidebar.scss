@@ -98,7 +98,9 @@
 
   img {
     display: block;
-    transform: translateY(1%) scale(1.17);
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    background-color: #fff;
   }
 }
 
