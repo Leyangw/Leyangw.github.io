@@ -122,16 +122,17 @@ button {
 .bio p + p { margin-top: 15px; }
 .intro-links {
   grid-area: links;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
+  justify-items: start;
   column-gap: 25px;
   row-gap: 8px;
   margin-top: 24px;
   font-size: 14.5px;
   font-weight: 550;
 }
-.intro-links .city { color: var(--muted); font-weight: 450; }
+.address-label { grid-column: 1; color: var(--ink); }
+.intro-links .city { grid-column: 2 / -1; font-weight: 450; }
 .portrait { grid-area: portrait; display: grid; place-items: center; }
 .portrait img {
   width: min(73%, 206px);
@@ -251,8 +252,13 @@ sup { line-height: 0; font-size: .86em; }
     padding-block: 34px 38px;
   }
   .intro h1 { align-self: end; font-size: clamp(36px, 9.8vw, 51px); }
-  .intro-links { align-self: start; margin-top: 10px; font-size: 13px; gap: 10px 17px; }
-  .intro-links .city { flex: 0 0 100%; }
+  .intro-links {
+    grid-template-columns: repeat(2, max-content);
+    align-self: start;
+    margin-top: 10px;
+    font-size: 13px;
+    gap: 8px 17px;
+  }
   .portrait img { width: min(100%, 116px); border-radius: 9px; }
   .bio { font-size: 15.5px; line-height: 1.68; margin-top: 24px; }
   .block { padding-block: 35px; }
