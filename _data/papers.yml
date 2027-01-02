@@ -1,0 +1,36 @@
+# Order here is the display order. An asterisk marks equal contribution.
+- title: "Zero Flux: Flow-Based Comparison of High-Dimensional Discrete Distributions"
+  authors: [Leyang Wang, Yakun Wang, Song Liu, Taiji Suzuki]
+  url: https://arxiv.org/pdf/2610.01472v1
+  status: ongoing
+
+- title: Zero-Flow Two-Sample Tests
+  authors: [Yakun Wang, Leyang Wang, Song Liu, Taiji Suzuki]
+  url: https://arxiv.org/abs/2607.21542
+  status: ongoing
+
+- title: Zero-Flow Encoders
+  authors: ["Yakun Wang*", "Leyang Wang*", Song Liu, Taiji Suzuki]
+  url: https://proceedings.mlr.press/v306/wang26ie.html
+  venue: ICML 2026
+
+- title: "VarDiU: A Variational Diffusive Upper Bound for One-Step Diffusion Distillation"
+  authors: ["Leyang Wang*", "Mingtian Zhang*", Zijing Ou, David Barber]
+  url: https://arxiv.org/abs/2508.20646
+  venue: NeurIPS 2025 Workshop on Structured Probabilistic Inference & Generative Modeling
+
+- title: Missing Data Imputation by Reducing Mutual Information with Rectified Flows
+  authors: [Jiahao Yu, Qizhen Ying, Leyang Wang, Ziyue Jiang, Song Liu]
+  url: https://arxiv.org/abs/2505.11749
+  venue: NeurIPS 2025
+
+- title: Guiding Time-Varying Generative Models with Natural Gradients on Exponential Family Manifold
+  authors: [Song Liu, Leyang Wang, Yakun Wang]
+  url: https://arxiv.org/pdf/2502.07650
+  venue: UAI 2025
+  award: "Outstanding Long Paper Award, ICLR 2025 Workshop on Deep Generative Model in Machine Learning: Theory, Principle and Efficacy"
+
+- title: High-Dimensional Differential Parameter Inference in Exponential Family using Time Score Matching
+  authors: ["Daniel J. Williams*", "Leyang Wang*", Qizhen Ying, Song Liu, Mladen Kolar]
+  url: https://proceedings.mlr.press/v258/williams25a.html
+  venue: AISTATS 2025

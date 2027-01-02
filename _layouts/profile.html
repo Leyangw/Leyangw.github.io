@@ -1,0 +1,105 @@
+---
+layout: academic
+---
+<section id="about" class="wrap intro" aria-labelledby="profile-name">
+  <h1 id="profile-name">{{ site.author.name }}</h1>
+  <div class="portrait">
+    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" width="1045" height="1505" alt="Portrait of {{ site.author.name }}" fetchpriority="high">
+  </div>
+  <div class="bio" id="research-interests">{{ content }}</div>
+  <div class="intro-links">
+    <a href="mailto:{{ site.author.email }}">Email</a>
+    <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+    <a class="city" href="#contact">{{ site.author.location }}</a>
+  </div>
+</section>
+
+<section class="wrap papers block" id="publications" aria-labelledby="publications--works-in-progress">
+  <div class="section-head">
+    <h2 id="publications--works-in-progress">Publications</h2>
+    <div hidden class="filters" role="group" aria-label="Filter publications">
+      <button type="button" aria-pressed="true" data-filter="all">All</button>
+      <button type="button" aria-pressed="false" data-filter="published">Published</button>
+      <button type="button" aria-pressed="false" data-filter="ongoing">In progress</button>
+    </div>
+    <span class="sr-only" role="status" id="result-count"></span>
+  </div>
+  <ul class="paper-list" role="list">
+    {% for paper in site.data.papers %}
+      <li class="paper" data-status="{{ paper.status | default: 'published' }}">
+        <div class="paper-info">
+          <h3><a href="{{ paper.url }}">{{ paper.title | escape }}</a></h3>
+          <p class="byline">
+            {% for name in paper.authors -%}
+              {%- assign author = name | remove: '*' -%}
+              {%- if author == site.author.name -%}<strong>{{ author }}</strong>{%- else -%}{{ author }}{%- endif -%}
+              {%- if name contains '*' -%}<sup>*</sup>{%- endif -%}
+              {%- unless forloop.last -%}, {% endunless -%}
+            {%- endfor %}
+          </p>
+          {% if paper.venue %}
+            <p class="venue">{{ paper.venue | escape }}</p>
+          {% else %}
+            <p class="venue">In progress</p>
+          {% endif %}
+          {% if paper.award %}<p class="prize">{{ paper.award | escape }}</p>{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+  <p class="note"><sup>*</sup> Equal contribution</p>
+</section>
+
+<div class="wrap background block" id="education">
+  <section aria-labelledby="education-heading">
+    <h2 id="education-heading">Education</h2>
+    <ol class="degrees">
+      <li>
+        <h3>The University of Tokyo</h3><span class="date">2026–2029</span>
+        <p>PhD in Mathematical Informatics</p>
+        <p class="detail">Graduate School of Information Science and Technology</p>
+      </li>
+      <li>
+        <h3>University College London</h3><span class="date">2024–2025</span>
+        <p>MSc in Computational Statistics and Machine Learning</p>
+        <p class="detail">Distinction. My thesis was supervised by <a href="http://web4.cs.ucl.ac.uk/staff/D.Barber/pmwiki/pmwiki.php">Prof. David Barber</a> and <a href="https://mingtian.ai/">Dr. Mingtian Zhang</a> at the UCL AI Centre.</p>
+      </li>
+      <li>
+        <h3>University of Bristol</h3><span class="date">2021–2024</span>
+        <p>Bachelor’s degree in Mathematics with Statistics</p>
+        <p class="detail">First Class Honours</p>
+      </li>
+    </ol>
+  </section>
+  <div class="recognition">
+    <section aria-labelledby="awards-scholarships--bursaries">
+      <h2 id="awards-scholarships--bursaries">Awards &amp; funding</h2>
+      <ul class="awards">
+        <li><span class="date">2025</span>Conference on Uncertainty in Artificial Intelligence (UAI) Scholarship</li>
+        <li><span class="date">2025</span>ICLR DeLTa Workshop Outstanding Long Paper Award</li>
+        <li><span class="date">2024</span>Summer Research Bursary, School of Mathematics, University of Bristol</li>
+      </ul>
+    </section>
+    <section aria-labelledby="reviewer">
+      <h2 id="reviewer">Reviewing</h2>
+      <p>UAI&nbsp;2027 · NeurIPS&nbsp;2026 STODY Workshop · UAI&nbsp;2026</p>
+    </section>
+  </div>
+</div>
+
+<section id="contact" class="wrap block contact" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Contact</h2>
+  <address>
+    <div>
+      <h3>Email</h3>
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><br>
+      <a href="mailto:{{ site.author.university_email }}">{{ site.author.university_email }}</a>
+    </div>
+    <div>
+      <h3>Office</h3>
+      Room 533, Faculty of Engineering Building&nbsp;14<br>
+      <a href="https://www.t.u-tokyo.ac.jp/en/foe/access">Hongo Campus</a>, The University of Tokyo<br>
+      {{ site.author.location }}
+    </div>
+  </address>
+</section>

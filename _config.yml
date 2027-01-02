@@ -25,11 +25,12 @@ author:
   avatar           : "leyang-wang.jpg?v=9d21ac3"
   name             : "Leyang Wang"
   pronouns         : # example: "she/her"  
-  bio              : "Statistics Student"
-  location         : "London, UK"
+  bio              : "PhD Student, The University of Tokyo"
+  location         : "Tokyo, Japan"
   employer         : #"Red Brick University"
   uri              : https://leyangw.github.io/ # URL
-  email            : "leyang.wang.24@ucl.ac.uk" 
+  email            : "leyang.wang@riken.jp"
+  university_email : "leyang@g.ecc.u-tokyo.ac.jp"
   github           : "Leyangw"
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile

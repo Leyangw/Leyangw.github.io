@@ -1,0 +1,42 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }} Feed" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/newsreader-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/inter-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script defer src="{{ '/assets/js/academic.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="identity" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}, home">
+        {{ site.title }}
+      </a>
+      <button class="menu" type="button" hidden aria-controls="nav" aria-expanded="false">Menu</button>
+      <nav id="nav" aria-label="Main">
+        {% for link in site.data.navigation.main %}
+          <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% elsif page.url == '/' and forloop.first %} aria-current="location"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    {{ content }}
+  </main>
+  <footer class="wrap site-footer">
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</span>
+    <div>
+      <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
